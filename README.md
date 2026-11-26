@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio starter
 
-## Getting Started
+A Next.js App Router portfolio organized around reusable components, separate
+content data, and dynamic project detail pages.
 
-First, run the development server:
+## Getting started
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` contains the routes and shared root layout.
+- `src/components/` contains reusable layout, section, and UI components.
+- `src/data/` contains project, skill, and experience content.
+- `src/lib/` contains shared helpers.
+- `public/` contains static assets such as images, icons, and a CV.
 
-## Learn More
+Project details use the dynamic route `src/app/projects/[slug]/page.tsx`; add
+entries to `src/data/projects.ts` to create project pages.
 
-To learn more about Next.js, take a look at the following resources:
+## Personalize the starter
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Replace any remaining sample contact address, experience, skills, and project
+content with your own details. Add your profile and project images under
+`public/images/`, and place a downloadable CV under `public/cv/`.
