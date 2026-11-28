@@ -21,7 +21,20 @@ export default function Navbar() {
       <nav className="nav-shell container-custom" aria-label="Main navigation">
         <Link className="brand" href="/" aria-label="Kyaw Zayar Min home">
           <span className="brand-mark" aria-hidden="true">
-            K
+            <svg
+              aria-hidden="true"
+              fill="none"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M7 4v16m10-16-9 8 9 8"
+                stroke="currentColor"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2.8"
+              />
+            </svg>
           </span>
           <span className="brand-name">Kyaw Zayar Min</span>
         </Link>

@@ -4,22 +4,26 @@ import type { Project } from "@/data/projects";
 import { cn } from "@/lib/utils";
 
 export default function ProjectCard({ project }: { project: Project }) {
+  const image = project.cardImage ?? project.image;
+
   return (
     <article className="project-card">
       <Link
         className={cn(
           "project-art",
-          project.image ? "project-art-image" : `project-art-${project.theme}`,
+          image ? "project-art-image" : `project-art-${project.theme}`,
+          project.cardImageFit === "contain" && "project-art-image-contain",
         )}
         href={`/projects/${project.slug}`}
         aria-label={`View ${project.title} project`}
       >
-        {project.image ? (
+        {image ? (
           <Image
             alt={`${project.title} preview`}
             fill
             sizes="(max-width: 760px) 100vw, 400px"
-            src={project.image}
+            src={image}
+            style={{ objectFit: project.cardImageFit ?? "cover" }}
           />
         ) : (
           <>
