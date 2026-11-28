@@ -538,6 +538,20 @@ a:focus-visible {
   color: #1d383e;
 }
 
+.project-art-image {
+  background: #111c30;
+}
+
+.project-art-image::before,
+.project-art-image::after {
+  display: none;
+}
+
+.project-art-image img {
+  object-fit: cover;
+  object-position: center;
+}
+
 .project-art > span:first-child {
   font-family: var(--font-mono);
   font-size: clamp(58px, 9vw, 106px);
@@ -807,6 +821,35 @@ a:focus-visible {
 
 .timeline-item h2 {
   margin-bottom: 5px;
+}
+
+.timeline-role {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: start;
+  column-gap: 16px;
+}
+
+.company-logo-wrap {
+  grid-row: 1 / span 2;
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+}
+
+.company-logo-wrap img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.timeline-role .text-list {
+  grid-column: 1 / -1;
 }
 
 .education-section {

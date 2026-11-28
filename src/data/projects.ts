@@ -4,8 +4,10 @@ export type Project = {
   category: string;
   year?: string;
   role?: string;
+  image?: string;
   summary: string;
   description: string;
+  highlights?: string[];
   stack: string[];
   featured: boolean;
   number: string;
@@ -62,6 +64,7 @@ export const projects: Project[] = [
     slug: "nyx-tournament",
     title: "NYX Tournament",
     category: "Tournament management",
+    image: "/images/projects/nyx-tournament.png",
     summary:
       "A badminton tournament platform for registration, payments, and match progression.",
     description:
@@ -70,6 +73,49 @@ export const projects: Project[] = [
     featured: true,
     number: "03",
     theme: "ocean",
+  },
+  {
+    slug: "nyx-admin-dashboard",
+    title: "NYX Admin Dashboard",
+    category: "Admin dashboard",
+    role: "Frontend Developer",
+    summary:
+      "A modular React administration platform for POS, training, rentals, canteen, and related business operations.",
+    description:
+      "The NYX Admin Dashboard is a browser-based administration application for managing point-of-sale and class-related operations. Built with React and Vite, it provides centralized interfaces for POS activities, training programs, rental bookings, canteen operations, and related business workflows. The application uses a feature-based modular architecture to separate business features, configuration, shared components, hooks, and API services.",
+    highlights: [
+      "Authentication supports POS and academic login flows, guest routes, protected routes, and route guards.",
+      "POS management includes orders, categories, products, customers, inventory, reports, and settings.",
+      "Training management covers courses, students, bookings, venues, overview, and settings.",
+      "Rental management provides overviews, walk-in court booking, and booking lists.",
+      "Canteen management includes menu and order screens for food service operations.",
+      "React Router organizes page composition around individual feature modules.",
+      "Authentication, POS, training, rentals, canteen, and tournament features remain separated in dedicated modules.",
+      "Shared components, hooks, utilities, and API services enable reusable functionality.",
+      "Separate main and payment API clients handle environment-based request configuration.",
+      "Feature-specific hooks and API services separate UI state management from backend request handling.",
+      "GitHub Actions automates dependency installation, production builds, and deployment to a Linux VPS.",
+      "SSH and rsync transfer build files to the VPS, with Nginx used to serve the application.",
+      "ESLint and automated tests support code quality and API URL configuration validation.",
+    ],
+    stack: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "React Router",
+      "REST APIs",
+      "CSS",
+      "Node.js",
+      "npm",
+      "GitHub Actions",
+      "Linux",
+      "SSH",
+      "rsync",
+      "Nginx",
+    ],
+    featured: true,
+    number: "04",
+    theme: "violet",
   },
 ];
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProject, projects } from "@/data/projects";
@@ -50,14 +51,37 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <p className="lead">{project.summary}</p>
       </header>
 
-      <div className={`project-art project-art-${project.theme}`}>
-        <span aria-hidden="true">{project.number}</span>
+      <div
+        className={`project-art ${
+          project.image ? "project-art-image" : `project-art-${project.theme}`
+        }`}
+      >
+        {project.image ? (
+          <Image
+            alt={`${project.title} preview`}
+            fill
+            sizes="(max-width: 760px) 100vw, 1200px"
+            src={project.image}
+          />
+        ) : (
+          <span aria-hidden="true">{project.number}</span>
+        )}
       </div>
 
       <div className="project-detail-grid">
         <section className="prose-section">
           <h2>The project</h2>
           <p>{project.description}</p>
+          {project.highlights?.length ? (
+            <>
+              <h2>Functionality</h2>
+              <ul className="text-list">
+                {project.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
         </section>
         <aside className="project-meta">
           <h2>Built with</h2>

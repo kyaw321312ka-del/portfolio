@@ -4,6 +4,7 @@ export const experience = [
     role: "Full Stack Developer",
     company: "ITVisionHub Company Limited",
     arrangement: "On-site",
+    logo: "/images/companies/itvisionhub-co-logo.jpg",
     highlights: [
       "Build and maintain applications with Laravel, Vue.js, React, and Node.js.",
       "Develop REST APIs, third-party integrations, and authentication features including Google OAuth.",
@@ -16,6 +17,7 @@ export const experience = [
     role: "Software Engineer",
     company: "Magway Software House",
     arrangement: "Remote",
+    logo: "/images/companies/msh-co-logo.jpg",
     highlights: [
       "Develop web and Android applications with Laravel, React, Node.js, and Flutter.",
       "Coordinate design, frontend, backend, and mobile development.",

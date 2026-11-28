@@ -24,11 +24,24 @@ export default function ExperiencePage() {
         {experience.map((role) => (
           <article className="timeline-item" key={`${role.company}-${role.role}`}>
             <p className="timeline-period">{role.period}</p>
-            <div>
-              <h2>{role.role}</h2>
-              <p className="timeline-company">
-                {role.company} · {role.arrangement}
-              </p>
+            <div className="timeline-role">
+              {role.logo ? (
+                <div className="company-logo-wrap">
+                  <Image
+                    alt={`${role.company} logo`}
+                    height={58}
+                    sizes="58px"
+                    src={role.logo}
+                    width={58}
+                  />
+                </div>
+              ) : null}
+              <div>
+                <h2>{role.role}</h2>
+                <p className="timeline-company">
+                  {role.company} · {role.arrangement}
+                </p>
+              </div>
               <ul className="text-list experience-highlights">
                 {role.highlights.map((highlight) => (
                   <li key={highlight}>{highlight}</li>
