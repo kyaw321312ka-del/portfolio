@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function Hero() {
@@ -29,29 +28,32 @@ export default function Hero() {
           </a>
         </div>
       </div>
-      <div className="hero-art">
-        <div className="orbit orbit-one" aria-hidden="true" />
-        <div className="orbit orbit-two" aria-hidden="true" />
-        <div className="orbit-core">
-          <Image
-            alt="Portrait of Kyaw Zayar Min"
-            fill
-            loading="eager"
-            sizes="(max-width: 760px) 120px, 165px"
-            src="/images/profile/profile.jpg"
-            style={{
-              borderRadius: "50%",
-              objectFit: "cover",
-              objectPosition: "center 44%",
-            }}
-          />
+      <div className="hero-art" aria-hidden="true">
+        <div className="hero-visual-glow" />
+        <div className="hero-orbit hero-orbit-one">
+          <span className="hero-orbit-dot" />
         </div>
-        <div className="orbit-label label-top" aria-hidden="true">
-          Design-minded
+        <div className="hero-orbit hero-orbit-two">
+          <span className="hero-orbit-dot" />
         </div>
-        <div className="orbit-label label-bottom" aria-hidden="true">
-          Detail-driven
+        <div className="hero-visual-core">
+          <svg
+            fill="none"
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m17 14-10 10 10 10M31 14l10 10-10 10M28 10l-8 28"
+              stroke="currentColor"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2.4"
+            />
+          </svg>
         </div>
+        <span className="hero-tech hero-tech-api">REST API</span>
+        <span className="hero-tech hero-tech-web">WEB</span>
+        <span className="hero-tech hero-tech-mobile">MOBILE</span>
       </div>
       <div className="hero-bottom">
         <span>Laravel · React · Node.js · Flutter</span>
